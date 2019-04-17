@@ -1,5 +1,6 @@
 
-![DiagramaDeClassesAtualizado](https://user-images.githubusercontent.com/48036333/56216870-9bcf4d00-6038-11e9-83f8-4fef68700eae.jpg)
+![Diagrama de classe](https://user-images.githubusercontent.com/48154683/56306289-74e84800-6118-11e9-92b3-66352117be16.jpg)
+
 ## PADRÕES DE ANALISE
 
 ### Contratos de derivativos
