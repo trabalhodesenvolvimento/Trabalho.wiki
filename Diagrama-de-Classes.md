@@ -1,5 +1,5 @@
 
-![Diagrama de classe](https://user-images.githubusercontent.com/48154683/56306289-74e84800-6118-11e9-92b3-66352117be16.jpg)
+![Diagrama de classe](https://user-images.githubusercontent.com/48154683/56374144-e091ea00-61d8-11e9-973a-5f1a42bbf810.jpg)
 
 ## PADRÕES DE ANALISE
 
