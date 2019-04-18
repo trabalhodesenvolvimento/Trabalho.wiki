@@ -8,7 +8,7 @@ Caso de Uso – Diagrama de Caso de Uso
 
 Casos de Orçar Serviço – Visão Cliente
 
-![Caso Orçar](https://user-images.githubusercontent.com/48154683/56374169-eab3e880-61d8-11e9-917b-77738369d751.JPG)
+![Caso Orçar serviço](https://user-images.githubusercontent.com/48154683/56376829-5305c880-61df-11e9-92ed-19a7396deabe.JPG)
 
 Fluxo Principal
 
@@ -18,10 +18,24 @@ Fluxos Alternativos
 
 Fluxo Alternativo – Passo 5 – Rejeitar orçamento
 
-![Fluxo Alternativo](https://user-images.githubusercontent.com/48154683/56374168-eab3e880-61d8-11e9-989e-5d900d3db207.JPG)
+![Fluxo Alternativo](https://user-images.githubusercontent.com/48154683/56376825-526d3200-61df-11e9-8086-9047ccfd8cc2.JPG)
 
 
 Fluxo Alternativo – Passo 6 – Não aprova o orçamento
 
-![Fluxo Alternativo2](https://user-images.githubusercontent.com/48154683/56374167-eab3e880-61d8-11e9-9210-f19d2a553f96.JPG)
+![Fluxo Alternativo2](https://user-images.githubusercontent.com/48154683/56376826-526d3200-61df-11e9-8f8f-67766bdee374.JPG)
+
+Requisitos Não Funcionais
+
+Usabilidade
+
+![Usabilidade](https://user-images.githubusercontent.com/48154683/56376828-526d3200-61df-11e9-805c-4eb89418283b.JPG)
+
+Desempenho
+
+![Desempenho](https://user-images.githubusercontent.com/48154683/56376831-5305c880-61df-11e9-82bc-24bda817fc95.JPG)
+
+Implementação
+
+![Implementação](https://user-images.githubusercontent.com/48154683/56376827-526d3200-61df-11e9-92f4-abf39d46e7a4.JPG)
 
