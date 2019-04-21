@@ -1,41 +1,37 @@
 Regras de Negócio Casos de Uso
 
-![Regras de Negócio](https://user-images.githubusercontent.com/48154683/56374170-eab3e880-61d8-11e9-9f8e-a7e4068d3ce1.JPG)
+![Regras de Negócio](https://user-images.githubusercontent.com/48154683/56476594-bd816780-6470-11e9-8630-08324108194e.JPG)
 
 Caso de Uso – Diagrama de Caso de Uso
 
-![UseCaseDiagram1](https://user-images.githubusercontent.com/48036333/56289521-81a87400-60f7-11e9-8843-a6c0a5391942.jpg)
+
 
 Casos de Orçar serviço – Visão Cliente
 
-![Caso Orçar serviço](https://user-images.githubusercontent.com/48154683/56376829-5305c880-61df-11e9-92ed-19a7396deabe.JPG)
+![Caso Orçar serviço](https://user-images.githubusercontent.com/48154683/56476591-bce8d100-6470-11e9-942c-5f107fa08898.JPG)
 
 Fluxo Principal
 
-![Fluxo Principal](https://user-images.githubusercontent.com/48154683/56374166-ea1b5200-61d8-11e9-992d-ca990ae36d66.JPG)
+![Fluxo Principal](https://user-images.githubusercontent.com/48154683/56476587-bc503a80-6470-11e9-880a-2461d6ab024f.JPG)
 
 Fluxos Alternativos
 
-Fluxo Alternativo – Passo 5 – Rejeitar orçamento
+Fluxo Alternativo – Passo 4 – Orçamento inválido
 
-![Fluxo Alternativo](https://user-images.githubusercontent.com/48154683/56376825-526d3200-61df-11e9-8086-9047ccfd8cc2.JPG)
-
-
-Fluxo Alternativo – Passo 6 – Não aprova o orçamento
-
-![Fluxo Alternativo2](https://user-images.githubusercontent.com/48154683/56376826-526d3200-61df-11e9-8f8f-67766bdee374.JPG)
+![Fluxo Alternativo](https://user-images.githubusercontent.com/48154683/56476588-bce8d100-6470-11e9-9d97-539f47586cbf.JPG)
 
 Requisitos Não Funcionais
 
 Usabilidade
 
-![Usabilidade](https://user-images.githubusercontent.com/48154683/56376828-526d3200-61df-11e9-805c-4eb89418283b.JPG)
+![Usabilidade](https://user-images.githubusercontent.com/48154683/56476592-bce8d100-6470-11e9-9cc4-a4edb2a07eb0.JPG)
 
 Desempenho
 
-![Desempenho](https://user-images.githubusercontent.com/48154683/56376831-5305c880-61df-11e9-82bc-24bda817fc95.JPG)
+![Desempenho](https://user-images.githubusercontent.com/48154683/56476590-bce8d100-6470-11e9-8361-e0d5fc4b471f.JPG)
 
 Implementação
 
-![Implementação](https://user-images.githubusercontent.com/48154683/56376827-526d3200-61df-11e9-92f4-abf39d46e7a4.JPG)
+
+![Implementação](https://user-images.githubusercontent.com/48154683/56476593-bd816780-6470-11e9-8b58-13102bc756e9.JPG)
 
