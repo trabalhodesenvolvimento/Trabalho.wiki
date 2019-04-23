@@ -1,0 +1,39 @@
+Regras de Negócio Casos de Uso
+
+![Regras de Negócio](https://user-images.githubusercontent.com/48154683/56531092-cf731100-6529-11e9-8bad-a1ad937803cf.JPG)
+
+Caso de Uso – Diagrama de Caso de Uso
+
+![UseCaseDiagram1](https://user-images.githubusercontent.com/48036333/56289521-81a87400-60f7-11e9-8843-a6c0a5391942.jpg)
+
+Casos de Criar conta – Visão Funcionário
+
+![Caso Criar Conta - Funcionário](https://user-images.githubusercontent.com/48154683/56531097-d00ba780-6529-11e9-85b6-ff68db25b1c2.JPG)
+
+Fluxo Principal
+
+![Fluxo Principal](https://user-images.githubusercontent.com/48154683/56531093-cf731100-6529-11e9-923b-fd4b18121042.JPG)
+
+Fluxos Alternativos
+
+Fluxo Alternativo – Passo 2 – E-mail já cadastrado
+
+![Fluxo Alternativo - email já cadastrado](https://user-images.githubusercontent.com/48154683/56531096-d00ba780-6529-11e9-9431-5462c36c3b9b.JPG)
+
+Fluxo Alternativo – Passo 5 – Informações inválidas
+
+![Fluxo Alternativo - Informações inválidas](https://user-images.githubusercontent.com/48154683/56531095-cf731100-6529-11e9-830e-acabdf4bb07c.JPG)
+
+Requisitos não funcionais
+
+Usabilidade
+
+![Usabilidade](https://user-images.githubusercontent.com/48154683/56531100-d00ba780-6529-11e9-96b1-488667e834d3.JPG)
+
+Desempenho
+
+![Desempenho](https://user-images.githubusercontent.com/48154683/56531099-d00ba780-6529-11e9-964d-eb3338805f40.JPG)
+
+Implementação
+
+![Implementação](https://user-images.githubusercontent.com/48154683/56531094-cf731100-6529-11e9-8a6e-12cddf1e707d.JPG)
