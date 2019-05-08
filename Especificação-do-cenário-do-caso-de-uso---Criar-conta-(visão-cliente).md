@@ -1,6 +1,6 @@
 Regras de Negócio Casos de Uso
 
-![Regras de Negócio](https://user-images.githubusercontent.com/48154683/56476655-d9d1d400-6471-11e9-808f-2f4c1c5642f0.JPG)
+![Regras de Negócio](https://user-images.githubusercontent.com/48154683/57203119-7c667880-6f83-11e9-8703-0d3e1393eb57.JPG)
 
 Caso de Uso
 
