@@ -28,11 +28,12 @@ Requisitos não funcionais
 
 Usabilidade
 
-![Usabilidade](https://user-images.githubusercontent.com/48154683/56531100-d00ba780-6529-11e9-96b1-488667e834d3.JPG)
+![Usabilidade](https://user-images.githubusercontent.com/48154683/57203118-7c667880-6f83-11e9-838c-ff732ed1b3ad.JPG)
+
 
 Desempenho
+![Desempenho](https://user-images.githubusercontent.com/48154683/57203117-7c667880-6f83-11e9-96c1-d001fe522682.JPG)
 
-![Desempenho](https://user-images.githubusercontent.com/48154683/56531099-d00ba780-6529-11e9-964d-eb3338805f40.JPG)
 
 Implementação
 
