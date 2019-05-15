@@ -4,7 +4,8 @@
 
 ## Diagrama de Classes de Projeto
 
-![Diagrama de Classes de Projeto](https://user-images.githubusercontent.com/48036333/57777331-118e0d80-76f8-11e9-889e-c508f79adce6.jpg)
+![Diagrama de Classes de Projeto](https://user-images.githubusercontent.com/48036333/57778293-1d7acf00-76fa-11e9-9199-c049ba4ca8c7.jpg)
+
 
 ## Diagrama de Sequência
 
