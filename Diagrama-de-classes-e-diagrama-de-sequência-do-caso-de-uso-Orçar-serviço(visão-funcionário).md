@@ -4,9 +4,13 @@
 
 ## Diagrama de classes
 
-![Diagrama de classe - Orçar serviço](https://user-images.githubusercontent.com/48154683/57620835-52531e80-7560-11e9-9491-4fb7f0139c9d.jpg)
+![Diagrama de classe - Orçar serviço](https://user-images.githubusercontent.com/48154683/57792821-4dd06680-7716-11e9-8f0c-1746e73a46ae.jpg)
 
 
 ## Diagrama de sequência
 
-![Diagrama de sequência - Orçar serviço](https://user-images.githubusercontent.com/48154683/57620834-52531e80-7560-11e9-8b45-0b66344d0017.jpg)
+
+![Diagrama de sequencia - Orçar serviço](https://user-images.githubusercontent.com/48154683/57792809-48731c00-7716-11e9-8478-27a0ac5612f9.jpg)
+
+
+
