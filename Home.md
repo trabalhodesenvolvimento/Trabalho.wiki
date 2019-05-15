@@ -2,11 +2,11 @@
 
 ###  Integrantes:
 
-Antônio - TIA: 31829740
+Antônio - TIA: 31829740 - Criar conta (visão cliente)
 
-Erick - TIA: 31840175
+Erick - TIA: 31840175 - Orçar serviço (visão funcionário)
 
-Fernando - TIA: 31849636
+Fernando - TIA: 31849636 - Criar conta (visão funcionário)
 
 ### Professora:
 
