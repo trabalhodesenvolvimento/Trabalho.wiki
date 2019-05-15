@@ -1,5 +1,5 @@
 
-![Diagrama de classe - contratação de serviço](https://user-images.githubusercontent.com/48154683/57620924-86c6da80-7560-11e9-9534-91e06e4af566.jpg)
+![Diagrama de classe - contração de serviço](https://user-images.githubusercontent.com/48154683/57792703-0b0e8e80-7716-11e9-849c-c52f4ad37641.jpg)
 ## PADRÕES DE ANALISE
 
 ### Contratos de derivativos
