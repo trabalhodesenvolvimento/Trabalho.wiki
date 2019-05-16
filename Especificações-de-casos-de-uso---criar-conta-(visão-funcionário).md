@@ -12,7 +12,7 @@ Casos de Criar conta – Visão Funcionário
 
 Fluxo Principal
 
-![Fluxo Principal](https://user-images.githubusercontent.com/48154683/56531093-cf731100-6529-11e9-923b-fd4b18121042.JPG)
+![Fluxo principal Pedreiro](https://user-images.githubusercontent.com/48036333/57851874-0f8b8380-77b8-11e9-9ea1-ce63499e9692.JPG)
 
 Fluxos Alternativos
 
