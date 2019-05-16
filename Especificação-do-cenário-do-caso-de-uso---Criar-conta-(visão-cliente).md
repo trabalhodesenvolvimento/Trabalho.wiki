@@ -13,7 +13,7 @@ Casos de Criar Conta – Visão Cliente
 
 Fluxo Principal
 
-![Fluxo Principal](https://user-images.githubusercontent.com/48154683/56476656-d9d1d400-6471-11e9-9881-35122473cbd0.JPG)
+![Fluxo principal Cliente](https://user-images.githubusercontent.com/48036333/57851868-0d292980-77b8-11e9-8802-f8709ccd04c4.JPG)
 
 Fluxo Alternativo - Passo 2 - (E-mail já cadastrado)
 
