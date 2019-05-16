@@ -4,8 +4,8 @@
 
 ## Diagrama de Classe
 
-![Diagrama de Classe](https://user-images.githubusercontent.com/48016926/57694472-27310380-7622-11e9-9894-615fc8baf5a2.jpg)
+![Diagrama de Classe](https://user-images.githubusercontent.com/48036333/57851986-54171f00-77b8-11e9-9df8-3e9963ef77fe.jpg)
 
 ## Diagrama de sequencia
 
-![Criar Conta (visão funcionario)](https://user-images.githubusercontent.com/48016926/57694452-16808d80-7622-11e9-97b4-331489b40e3f.jpg)
+![Criar Conta (visão funcionario)](https://user-images.githubusercontent.com/48036333/57851950-3cd83180-77b8-11e9-8834-ed4525a80809.jpg)
