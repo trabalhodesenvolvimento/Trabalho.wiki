@@ -1,5 +1,6 @@
 Regras de Negócio Casos de Uso
 
+casosdeusoo
 ![Regras de Negócio](https://user-images.githubusercontent.com/48154683/57203119-7c667880-6f83-11e9-8703-0d3e1393eb57.JPG)
 
 Caso de Uso – Diagrama de Caso de Uso
