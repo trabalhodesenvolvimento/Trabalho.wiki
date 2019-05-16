@@ -9,3 +9,4 @@
 ## Diagrama de sequencia
 
 ![Criar Conta (visão funcionario)](https://user-images.githubusercontent.com/48036333/57851950-3cd83180-77b8-11e9-8834-ed4525a80809.jpg)
+fernando
