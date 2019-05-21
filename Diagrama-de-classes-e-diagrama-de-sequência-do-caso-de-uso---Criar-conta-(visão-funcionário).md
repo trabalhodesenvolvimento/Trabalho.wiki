@@ -8,4 +8,4 @@
 
 ## Diagrama de sequencia
 
-![Criar Conta (visão funcionario)](https://user-images.githubusercontent.com/48036333/57851950-3cd83180-77b8-11e9-8834-ed4525a80809.jpg)
+![sequencia](https://user-images.githubusercontent.com/48016926/58095436-6377dd00-7ba9-11e9-9b0f-84adfce310f5.jpg)
