@@ -13,7 +13,7 @@ Casos de Orçar serviço – Visão Funcionário
 
 Fluxo Principal
 
-![Fluxo Principal](https://user-images.githubusercontent.com/48154683/57203113-7bcde200-6f83-11e9-95fd-395965500d15.JPG)
+![Fluxo Principal](https://user-images.githubusercontent.com/48154683/58383867-e4701380-7fb1-11e9-94a7-59c5970cd960.JPG)
 
 Fluxos Alternativos
 
